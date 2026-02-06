@@ -44,6 +44,12 @@ Open `spotify-migrator-v3-final.html` in any modern browser (Chrome, Firefox, Sa
 - Up to 2 automatic retries for transient errors
 - Cancel button to stop import at any time (already added tracks are kept)
 
+## Screenshots
+<img width="750" height="600" alt="Снимок экрана 2026-02-06 в 12 55 49" src="https://github.com/user-attachments/assets/a0498fa9-21c8-49dc-a5c9-4ecc09557a9f" />
+<img width="750" height="600" alt="Снимок экрана 2026-02-06 в 12 55 30" src="https://github.com/user-attachments/assets/22a7c556-7cd0-4309-94e4-16bcd8772b68" />
+
+
+
 ## License
 
 [MIT](LICENSE)
